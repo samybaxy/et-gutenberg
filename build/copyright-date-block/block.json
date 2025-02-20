@@ -5,8 +5,7 @@
   "version": "0.1.0",
   "title": "Copyright Date Block",
   "category": "widgets",
-  "icon": "smiley",
-  "description": "Example block scaffolded with Create Block tool.",
+  "description": "Display your site’s copyright date.",
   "example": {},
   "supports": {
     "html": false
