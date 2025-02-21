@@ -3,18 +3,11 @@
   "apiVersion": 3,
   "name": "create-block/copyright-date-block",
   "version": "0.1.0",
-  "title": "Copyright Date Block",
-  "category": "widgets",
-  "description": "Display your site’s copyright date.",
+  "title": "Server Side Rendering",
+  "category": "common",
+  "description": "Server side rendering block.",
   "supports": {
-    "color": {
-      "background": false,
-      "text": true
-    },
-    "html": false,
-    "typography": {
-      "fontSize": true
-    }
+    "html": false
   },
   "example": {},
   "textdomain": "copyright-date-block",
