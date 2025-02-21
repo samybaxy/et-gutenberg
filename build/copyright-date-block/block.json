@@ -16,14 +16,6 @@
       "fontSize": true
     }
   },
-  "attributes": {
-    "showStartingYear": {
-      "type": "boolean"
-    },
-    "startingYear": {
-      "type": "string"
-    }
-  },
   "example": {},
   "textdomain": "copyright-date-block",
   "editorScript": "file:./index.js",

@@ -11,30 +11,4 @@ import { __ } from '@wordpress/i18n';
  *
  * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#useblockprops
  */
-import { InspectorControls, useBlockProps } from '@wordpress/block-editor';
-import { PanelBody, TextControl, ToggleControl } from '@wordpress/components';
-
-/**
- * The edit function describes the structure of your block in the context of the
- * editor. This represents what the editor will render when the block is used.
- *
- * @see https://developer.wordpress.org/block-editor/reference-guides/block-api/block-edit-save/#edit
- *
- * @return {Element} Element to render.
- */
-export default function Save({ attributes, setAttributes }) {
-    const { showStartingYear, startingYear } = attributes;
-	const currentYear = new Date().getFullYear().toString();
-    
-    let displayDate;
-
-    if ( showStartingYear && startingYear ) {
-            displayDate = startingYear + '–' + currentYear;
-    } else {
-        displayDate = currentYear;
-    }
-
-    return (
-        <p { ...useBlockProps.save() }>© { displayDate }</p>
-    );
-}
+import { useBlockProps } from '@wordpress/block-editor';
