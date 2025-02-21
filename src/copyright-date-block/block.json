@@ -6,7 +6,6 @@
 	"title": "Copyright Date Block",
 	"category": "widgets",
 	"description": "Display your site’s copyright date.",
-	"example": {},
 	"supports": {
         "color": {
             "background": false,
@@ -17,6 +16,15 @@
             "fontSize": true
         }
 	},
+    "attributes": {
+        "showStartingYear": {
+            "type": "boolean"
+        },
+        "startingYear": {
+            "type": "string"
+        }
+    },
+	"example": {},
 	"textdomain": "copyright-date-block",
 	"editorScript": "file:./index.js",
 	"render": "file:./render.php"

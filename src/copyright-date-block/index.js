@@ -10,6 +10,7 @@ import { registerBlockType } from '@wordpress/blocks';
  */
 import Edit from './edit';
 import metadata from './block.json';
+import save from './save';
 
 /**
  * Every block starts by registering a new block type definition.
@@ -33,4 +34,5 @@ registerBlockType( metadata.name, {
 	 */
     icon: calendarIcon,
 	edit: Edit,
+    save
 } );
