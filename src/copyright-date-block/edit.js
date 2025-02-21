@@ -11,7 +11,7 @@ import { __ } from '@wordpress/i18n';
  *
  * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#useblockprops
  */
-import { useBlockProps } from '@wordpress/block-editor';
+import { useBlockProps, RichText } from '@wordpress/block-editor';
 
 /**
  * The edit function describes the structure of your block in the context of the
@@ -21,10 +21,23 @@ import { useBlockProps } from '@wordpress/block-editor';
  *
  * @return {Element} Element to render.
  */
-export default function Edit() {
+export default function Edit({ attributes, setAttributes }) {
 	const currentYear = new Date().getFullYear().toString();
 
     return (
-        <p { ...useBlockProps() }>© { currentYear }</p>
+        <div {...useBlockProps()}>
+            <RichText
+                tagName="h2"
+                value={attributes.title}
+                onChange={(value) => setAttributes({ title: value })}
+                placeholder={__('Enter title...', 'copyright-date-block')}
+            />
+            <RichText
+                tagName="p"
+                value={attributes.content}
+                onChange={(value) => setAttributes({ content: value })}
+                placeholder={__('Enter content...', 'copyright-date-block')}
+            />
+        </div>
     );
 }
