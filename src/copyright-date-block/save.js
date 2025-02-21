@@ -11,4 +11,13 @@ import { __ } from '@wordpress/i18n';
  *
  * @see https://developer.wordpress.org/block-editor/reference-guides/packages/packages-block-editor/#useblockprops
  */
-import { useBlockProps } from '@wordpress/block-editor';
+import { useBlockProps, RichText } from '@wordpress/block-editor';
+
+export default function save({ attributes }) {
+    return (
+        <div {...useBlockProps.save()}>
+            <h2>{attributes.title}</h2>
+            <p>{attributes.content}</p>
+        </div>
+    );
+}

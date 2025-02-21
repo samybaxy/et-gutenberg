@@ -8,7 +8,7 @@
   \*********************************************/
 /***/ ((module) => {
 
-module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/copyright-date-block","version":"0.1.0","title":"Fixed CTA Block","category":"common","description":"A static title and content block.","supports":{"html":false},"example":{},"attributes":{"title":{"type":"string","default":"Call to Action"},"content":{"type":"string","default":"This is a simple CTA block."}},"textdomain":"copyright-date-block","editorScript":"file:./index.js","render":"file:./render.php"}');
+module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/copyright-date-block","version":"0.1.0","title":"Fixed CTA Block","category":"common","description":"A static title and content block.","supports":{"html":false},"example":{},"attributes":{"title":{"type":"string","default":"Call to Action"},"content":{"type":"string","default":"This is a simple CTA block."}},"textdomain":"copyright-date-block","editorScript":"file:./index.js"}');
 
 /***/ }),
 
